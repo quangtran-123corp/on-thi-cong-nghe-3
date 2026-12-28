@@ -274,7 +274,54 @@ const Q=[
 {b:4,q:'Nơi sản xuất các chương trình truyền hình và phát tín hiệu là nơi nào?',o:['Đài truyền hình','Máy thu hình','Máy thu thanh','Bộ điều khiển'],g:'Đài truyền hình sản xuất chương trình và phát tín hiệu, ti vi thu tín hiệu.'},
 {b:5,q:'Nhãn này cảnh báo điều gì?',img:'volt',o:['Có điện nguy hiểm','Vật sắc nhọn','Có khí ga','Đường trơn'],g:'Tam giác vàng có tia sét cảnh báo có điện, không được lại gần hay chạm vào.'},
 {b:5,q:'Khi có cháy, cần gọi số điện thoại nào?',o:['114','113','115'],g:'114 là chữa cháy, 113 là công an, 115 là cấp cứu.'},
-{b:5,q:'Vừa sạc pin vừa dùng điện thoại là an toàn.',tf:false,g:'Điện thoại vừa sạc vừa dùng bị nóng, có thể cháy nổ hoặc gây điện giật.'}
+{b:5,q:'Vừa sạc pin vừa dùng điện thoại là an toàn.',tf:false,g:'Điện thoại vừa sạc vừa dùng bị nóng, có thể cháy nổ hoặc gây điện giật.'},
+// Đề ôn mới dạng trắc nghiệm: pg = trang, de = số bài trong đề. Không trộn vào phần ôn theo bài và thi thử.
+{b:3,pg:1,de:1,q:'Tác dụng của máy thu thanh là gì?',o:['Nghe các chương trình phát thanh','Xem các chương trình truyền hình','Làm mát không khí trong phòng'],g:'Máy thu thanh (cái đài) dùng để nghe. Muốn xem hình thì dùng ti vi.'},
+{b:0,pg:1,de:1,q:'Sản phẩm công nghệ là gì?',o:['Do con người làm ra để phục vụ cuộc sống','Có sẵn trong tự nhiên quanh ta','Là các loài động vật, thực vật'],g:'Từ quan trọng là “con người làm ra”.'},
+{b:2,pg:1,de:1,q:'Tác dụng của quạt điện là gì?',o:['Tạo ra gió, giúp làm mát','Cung cấp ánh sáng để học bài','Bảo quản thức ăn'],g:'Cánh quạt quay tạo ra gió. Đèn học cho ánh sáng, tủ lạnh bảo quản thức ăn.'},
+{b:0,pg:1,de:2,q:'Đâu là sản phẩm công nghệ?',o:['Nồi cơm điện','Đám mây','Con suối'],g:'Nồi cơm điện do con người làm ra. Đám mây, con suối có sẵn trong tự nhiên.'},
+{b:0,pg:1,de:2,q:'Đâu <u>không phải</u> là sản phẩm công nghệ?',o:['Cây bàng','Xe đạp','Cái cặp sách'],g:'Đề hỏi “không phải”. Cây bàng là đối tượng tự nhiên, còn xe đạp và cặp sách do con người làm ra.'},
+{b:1,pg:1,de:3,q:'Bộ phận nào của đèn học phát ra ánh sáng?',o:['Bóng đèn','Công tắc','Chụp đèn'],g:'Bóng đèn phát sáng. Công tắc chỉ để bật, tắt đèn.'},
+{b:1,pg:1,de:3,q:'Công tắc của đèn học dùng để làm gì?',o:['Bật, tắt đèn','Phát ra ánh sáng','Giữ cho đèn đứng vững'],g:'Bấm công tắc để bật hoặc tắt đèn.'},
+{b:1,pg:1,de:3,q:'Đế đèn có tác dụng gì?',o:['Giữ cho đèn đứng vững','Nối đèn với nguồn điện','Tập trung ánh sáng'],g:'Đế nằm ở dưới cùng nên giữ cho đèn đứng vững.'},
+{b:1,pg:1,de:3,q:'Chụp đèn có tác dụng gì?',o:['Bảo vệ bóng đèn, tập trung ánh sáng','Nối đèn học với nguồn điện','Bật, tắt và chỉnh độ sáng của đèn'],g:'Chụp đèn che quanh bóng đèn: vừa bảo vệ bóng, vừa gom ánh sáng lại.'},
+{b:1,pg:1,de:3,q:'Bộ phận nào nối đèn với nguồn điện?',o:['Dây nguồn','Thân đèn','Đế đèn'],g:'Dây nguồn có phích cắm để cắm vào ổ điện.'},
+{b:3,pg:2,de:4,q:'Hình này là sản phẩm công nghệ nào?',img:'radio',o:['Máy thu thanh','Ti vi','Lò vi sóng'],g:'Có ăng ten, loa và núm chọn kênh, không có màn hình: đó là máy thu thanh.'},
+{b:4,pg:2,de:4,q:'Hình này là sản phẩm công nghệ nào?',img:'tv',o:['Ti vi','Máy thu thanh','Tủ lạnh'],g:'Có màn hình lớn để xem hình ảnh: đó là ti vi (máy thu hình).'},
+{b:1,pg:2,de:4,q:'Hình này là sản phẩm công nghệ nào?',img:'lamp',o:['Đèn học','Quạt bàn','Máy thu thanh'],g:'Có bóng đèn, chụp đèn, thân đèn và đế đèn: đó là đèn học.'},
+{b:0,pg:2,de:4,q:'Hình này là sản phẩm công nghệ nào?',img:'tuLanh',o:['Tủ lạnh','Ti vi','Lò vi sóng'],g:'Tủ cao có hai cánh cửa, dùng để bảo quản thức ăn: đó là tủ lạnh.'},
+{b:2,pg:2,de:5,q:'Tuốc năng để điều chỉnh hướng quạt.',tf:true,g:'Tuốc năng giúp quạt quay qua lại hoặc đứng yên một hướng.'},
+{b:2,pg:2,de:5,q:'Lồng quạt để tạo ra gió.',tf:false,g:'Cánh quạt quay mới tạo ra gió. Lồng quạt để bảo vệ cánh quạt.'},
+{b:2,pg:2,de:5,q:'Đế quạt giữ cho quạt đứng vững.',tf:true,g:'Đế quạt nằm dưới cùng, giữ cho quạt không bị đổ.'},
+{b:2,pg:2,de:5,q:'Nút điều khiển để nối quạt với nguồn điện.',tf:false,g:'Dây nguồn mới nối quạt với nguồn điện. Nút điều khiển để bật, tắt và chọn tốc độ.'},
+{b:2,pg:2,de:6,q:'Thứ tự đúng các bước sử dụng quạt điện là gì?',o:['Đặt quạt → Bật quạt, chọn tốc độ → Chỉnh hướng gió → Tắt quạt','Bật quạt, chọn tốc độ → Tắt quạt → Đặt quạt → Chỉnh hướng gió','Tắt quạt → Chỉnh hướng gió → Bật quạt, chọn tốc độ → Đặt quạt'],g:'Bước đầu là đặt quạt nơi bằng phẳng, chắc chắn. Bước cuối là tắt quạt khi không dùng.'},
+{b:3,pg:2,de:6,q:'Thứ tự đúng các bước sử dụng máy thu thanh là gì?',o:['Đặt máy, kéo ăng ten → Bật máy → Chọn kênh, chỉnh âm lượng → Tắt máy','Chọn kênh, chỉnh âm lượng → Bật máy → Tắt máy → Đặt máy, kéo ăng ten','Bật máy → Tắt máy → Đặt máy, kéo ăng ten → Chọn kênh, chỉnh âm lượng'],g:'Phải bật máy rồi mới chọn kênh và chỉnh âm lượng được. Tắt máy là bước cuối.'},
+{b:4,pg:2,de:6,q:'Thứ tự đúng các bước sử dụng ti vi là gì?',o:['Bật ti vi → Chọn kênh → Chỉnh âm lượng → Tắt ti vi','Chọn kênh → Bật ti vi → Tắt ti vi → Chỉnh âm lượng','Tắt ti vi → Chỉnh âm lượng → Chọn kênh → Bật ti vi'],g:'Bật ti vi trước, tắt ti vi sau cùng. Các bước điều chỉnh nằm ở giữa.'},
+{b:0,pg:3,de:7,q:'Chọn từ điền vào chỗ chấm:<br>Cây cối, sông, núi là <b>(1)</b>…… vì chúng <b>(2)</b>…… trong tự nhiên.',o:['(1) đối tượng tự nhiên, (2) có sẵn','(1) sản phẩm công nghệ, (2) có sẵn','(1) có sẵn, (2) đối tượng tự nhiên'],g:'Cây cối, sông, núi là đối tượng tự nhiên vì chúng có sẵn trong tự nhiên.'},
+{b:0,pg:3,de:7,q:'Chọn từ điền vào chỗ chấm:<br>Xe đạp, ti vi, tủ lạnh là <b>(1)</b>…… vì chúng do <b>(2)</b>…… làm ra.',o:['(1) sản phẩm công nghệ, (2) con người','(1) đối tượng tự nhiên, (2) con người','(1) con người, (2) sản phẩm công nghệ'],g:'Xe đạp, ti vi, tủ lạnh là sản phẩm công nghệ vì chúng do con người làm ra.'},
+{b:3,pg:3,de:7,q:'Chọn từ điền vào chỗ chấm:<br>Đài phát thanh là nơi <b>(1)</b>…… các chương trình phát thanh và phát <b>(2)</b>…… truyền thanh qua ăng ten.',o:['(1) sản xuất, (2) tín hiệu','(1) tín hiệu, (2) sản xuất','(1) sản xuất, (2) hình ảnh'],g:'Đài phát thanh sản xuất chương trình, rồi phát tín hiệu đi xa.'},
+{b:3,pg:3,de:7,q:'Chọn từ điền vào chỗ chấm:<br>Máy thu thanh thu nhận tín hiệu rồi phát …… ra loa.',o:['âm thanh','hình ảnh','ánh sáng'],g:'Loa phát ra âm thanh. Máy thu thanh không có hình ảnh.'},
+{b:2,pg:3,de:7,q:'Chọn từ điền vào chỗ chấm:<br>Quạt điện tạo ra gió, giúp ……',o:['làm mát','chiếu sáng','bảo quản thức ăn'],g:'Quạt điện tạo ra gió, giúp làm mát.'},
+{b:2,pg:3,de:7,q:'Chọn từ điền vào chỗ chấm:<br>Cần đặt quạt trên bề mặt <b>(1)</b>……, chắc chắn và không chạm vào cánh quạt để đảm bảo <b>(2)</b>……',o:['(1) bằng phẳng, (2) an toàn','(1) an toàn, (2) bằng phẳng','(1) gồ ghề, (2) an toàn'],g:'Bề mặt bằng phẳng thì quạt không đổ. Không chạm vào cánh quạt để đảm bảo an toàn.'},
+{b:1,pg:3,de:8,q:'Hai việc nào giúp bảo vệ mắt khi sử dụng đèn học?',o:['Chỉnh đèn chiếu vào sách vở và chọn độ sáng vừa đủ','Chỉnh đèn chiếu vào mắt và bật sáng nhất','Để đèn thật tối và cúi sát mặt vào vở'],g:'Khi viết tự luận: “Em chỉnh đèn chiếu vào sách vở, không chiếu vào mắt. Em chỉnh độ sáng vừa đủ.”'},
+{b:5,pg:3,de:9,q:'Hai việc nào giúp tiết kiệm điện khi dùng quạt điện và ti vi?',o:['Tắt khi không dùng và chọn tốc độ quạt vừa phải','Khóa vòi nước và tắt bếp khi nấu xong','Bật quạt mạnh nhất và mở ti vi cả ngày'],g:'Đề hỏi tiết kiệm điện, nên khóa vòi nước là lạc đề. Khi viết tự luận: “Em tắt quạt, tắt ti vi khi không sử dụng.”'},
+{b:3,pg:3,de:10,q:'Hai việc nào là sử dụng máy thu thanh đúng cách?',o:['Chỉnh âm lượng vừa đủ nghe và tắt máy khi không nghe','Mở thật to cho cả xóm nghe và để máy chạy suốt đêm','Đặt máy cạnh chậu nước và vặn núm thật mạnh tay'],g:'Khi viết tự luận: “Em chỉnh âm lượng vừa đủ nghe. Em tắt máy khi không nghe nữa.”'},
+{b:2,pg:3,de:11,q:'Bạn nhỏ chọc bút vào quạt đang quay. Bạn dùng quạt an toàn chưa? Vì sao?',img:'poke',o:['Chưa an toàn, vì bút có thể gãy văng ra và làm bạn bị thương','Chưa an toàn, vì làm như vậy bút sẽ mau hết mực','An toàn, vì bạn chỉ chọc bút chứ không chọc tay'],g:'Khi viết tự luận: “Bạn nhỏ sử dụng quạt chưa an toàn. Vì bút có thể gãy văng ra hoặc bạn bị thương ở tay.”'},
+{b:2,pg:3,de:11,q:'Em nên nhắc bạn nhỏ trong hình như thế nào?',img:'poke',o:['Bạn đừng chọc tay hay đồ vật vào quạt, hãy ngồi cách xa quạt','Bạn hãy đổi sang chiếc bút dài hơn để tay ở xa quạt','Bạn hãy bật quạt chậm lại rồi chọc bút vào tiếp'],g:'Lời nhắc đúng phải làm cho bạn được an toàn: không chọc vào quạt và ngồi cách xa.'},
+{b:4,pg:4,de:12,q:'Bạn nhỏ xem ti vi như trong hình thì điều gì có thể xảy ra?',img:'tvNear',o:['Mắt bị mỏi, có hại cho mắt','Ti vi phát ra tiếng to hơn','Bạn hiểu chương trình nhanh hơn'],g:'Khi viết tự luận: “Xem ti vi quá gần làm mắt bị mỏi, có hại cho mắt.”'},
+{b:4,pg:4,de:12,q:'Bạn nhỏ trong hình nên xem ti vi như thế nào cho đúng?',img:'tvNear',o:['Ngồi xa màn hình, chính diện và không xem quá lâu','Đứng sát màn hình nhưng chỉ xem một lúc','Ngồi cách màn hình 50 cm để nhìn cho rõ'],g:'50 cm là quá gần với ti vi. Khoảng cách phù hợp tùy cỡ màn hình, theo hướng dẫn của nhà sản xuất.'},
+{b:5,pg:4,de:13,q:'Cốc nước bị đổ cạnh ổ cắm điện đang dùng. Điều gì có thể xảy ra?',img:'water',o:['Chập điện, cháy hoặc điện giật','Ổ cắm được rửa sạch hơn','Nước tự khô nên không sao cả'],g:'Khi viết tự luận: “Nước chảy vào ổ cắm có thể gây chập điện, cháy hoặc điện giật.”'},
+{b:5,pg:4,de:13,q:'Em xử lí thế nào khi thấy nước đổ cạnh ổ cắm điện đang dùng?',img:'water',o:['Không chạm vào, tránh xa và báo ngay người lớn','Lấy khăn lau thật nhanh trước khi nước chảy vào ổ','Tự rút hết các phích cắm ra rồi lau khô'],g:'Nhớ 3 bước: không chạm vào, tránh xa, báo người lớn để ngắt nguồn điện.'},
+{b:2,pg:4,de:14,q:'Quạt đang chạy bỗng kêu to và có mùi khét. An nên làm gì?',o:['Không dùng quạt nữa và báo ngay cho người lớn','Tháo quạt ra xem bên trong bị hỏng chỗ nào','Bật quạt mạnh hơn cho hết mùi khét'],g:'Khi viết tự luận: “An không dùng quạt nữa và báo ngay cho người lớn để ngắt điện, kiểm tra. An không tự sửa quạt.”'},
+{b:1,pg:4,de:15,q:'Thường xuyên học bài ở nơi thiếu ánh sáng ảnh hưởng gì đến sức khỏe?',o:['Mắt bị mỏi, nhức và có hại cho mắt','Tai nghe kém và hay bị ù','Không ảnh hưởng gì đến sức khỏe'],g:'Thiếu ánh sáng thì hại mắt, âm thanh quá to mới hại tai. Vì vậy cần bật đèn học đủ sáng.'},
+{b:5,pg:4,de:16,q:'Lan phát hiện ổ cắm điện bị vỡ, lộ phần kim loại. Nếu là Lan, em sẽ làm gì?',o:['Không chạm, không cắm điện vào đó và báo ngay người lớn','Lấy băng dính dán lại rồi cắm đèn học như bình thường','Cắm thật nhanh để tay không chạm vào phần kim loại'],g:'Khi viết tự luận: “Nếu là Lan, em sẽ không chạm vào ổ điện đó. Em tránh xa và báo ngay cho người lớn.”'},
+{b:5,pg:4,de:16,q:'Vì sao không được chạm vào ổ cắm điện bị vỡ, lộ kim loại?',o:['Vì có thể bị điện giật','Vì tay sẽ bị dính bẩn','Vì ổ cắm sẽ bị cũ đi'],g:'Kim loại dẫn điện, chạm vào có thể bị điện giật rất nguy hiểm.'},
+{b:5,pg:5,de:17,q:'Nam vừa rửa tay, tay còn ướt mà định cắm ngay phích quạt. Việc làm đó có an toàn không? Vì sao?',o:['Không an toàn, vì tay ướt chạm vào đồ điện dễ bị điện giật','Không an toàn, vì nước làm quạt chạy chậm hơn','An toàn, vì Nam chỉ cầm vào phần nhựa của phích cắm'],g:'Khi viết tự luận: “Việc làm của Nam không an toàn. Vì tay ướt rất dễ bị điện giật.”'},
+{b:5,pg:5,de:17,q:'Nếu em là Nam, tay đang còn ướt, em sẽ làm thế nào?',o:['Lau tay thật khô rồi mới cắm, hoặc nhờ người lớn','Vẩy tay vài cái cho bớt nước rồi cắm luôn','Cắm bằng một tay, tay kia giơ lên cao'],g:'Khi viết tự luận: “Nếu là Nam, em sẽ lau tay thật khô rồi mới cắm, hoặc nhờ người lớn cắm giúp.”'},
+{b:5,pg:5,de:18,q:'Em trai Hà cầm que kim loại định chọc vào ổ điện. Việc làm đó có an toàn không? Vì sao?',o:['Không an toàn, vì kim loại dẫn điện nên sẽ bị điện giật','Không an toàn, vì que kim loại sẽ bị cong mất','An toàn, vì em chỉ chạm vào que chứ không chạm vào ổ điện'],g:'Khi viết tự luận: “Việc làm của em trai Hà không an toàn. Vì kim loại dẫn điện nên sẽ bị điện giật.”'},
+{b:5,pg:5,de:18,q:'Nếu là Hà, em sẽ làm gì khi thấy em trai định chọc que vào ổ điện?',o:['Bảo em dừng lại, đưa em ra xa và báo người lớn','Đổi cho em một chiếc que kim loại ngắn hơn','Đứng xem em làm rồi kể lại cho bố mẹ nghe'],g:'Khi viết tự luận: “Nếu là Hà, em sẽ bảo em dừng lại ngay, đưa em ra xa ổ điện và báo cho người lớn.”'},
+{b:5,pg:5,de:19,q:'Nga chạy đi chơi, để ti vi và quạt vẫn bật trong phòng không có người. Việc làm đó đúng hay chưa đúng? Vì sao?',o:['Chưa đúng, vì lãng phí điện và có thể không an toàn','Chưa đúng, vì bạn của Nga không được xem ti vi','Đúng, vì khi về Nga không cần bật lại nữa'],g:'Khi viết tự luận: “Việc làm của Nga chưa đúng. Vì để ti vi và quạt chạy khi không có người sẽ lãng phí điện.”'},
+{b:5,pg:5,de:19,q:'Nếu em là Nga, em sẽ làm gì trước khi đi chơi?',o:['Tắt ti vi, tắt quạt rồi mới đi chơi','Tắt ti vi nhưng để quạt chạy cho mát phòng','Vặn nhỏ tiếng ti vi rồi đi chơi'],g:'Khi viết tự luận: “Nếu là Nga, em sẽ tắt ti vi, tắt quạt rồi mới đi chơi.”'}
 ];
 
 /* ---------- Hình cho phần ôn cuối học kì 1 ---------- */
@@ -292,6 +339,18 @@ fridge:pic(240,150,'Tủ lạnh mở cửa trong khi bạn nhỏ đứng ăn',`<
 socket:pic(240,150,'Một ổ cắm điện cắm chằng chịt nhiều phích và dây',`<rect x="26" y="34" width="188" height="62" rx="12" fill="#fff" stroke="#1b2a4a" stroke-width="3"/>${[48,80,112,144,176].map((x,i)=>`<path d="M${x+8} 74 C${x} 130 ${200-i*36} 100 ${190-i*30} 150" stroke="${['#1b2a4a','#ef4b3f','#1f6fd1','#5c6a86','#1b2a4a'][i]}" stroke-width="6" fill="none"/><rect x="${x-5}" y="46" width="27" height="32" rx="5" fill="#1b2a4a"/>`).join('')}<path d="M214 14 l-12 20 h10 l-6 18 l20 -24 h-11 l7 -14Z" fill="#ef4b3f"/>`)
 };
 SIGN.volt=`<svg viewBox="0 0 120 120" role="img" aria-label="Tam giác vàng có hình tia sét"><path d="M60 10 L113 104 H7 Z" fill="#ffd000" stroke="#111" stroke-width="7" stroke-linejoin="round"/><path d="M66 34 L44 70 H58 L52 94 L78 60 H63 L74 38 Z" fill="#111"/></svg>`;
+Object.assign(PIC,{
+radio:pic(100,100,'Một đồ dùng có cần dài ở trên, lưới tròn và hai núm vặn',`<path d="M74 40 L90 12" stroke="#1b2a4a" stroke-width="3"/><circle cx="90" cy="12" r="3" fill="#ef4b3f"/><path d="M32 40 v-9 h32 v9" fill="none" stroke="#1b2a4a" stroke-width="4"/><rect x="10" y="40" width="80" height="46" rx="6" fill="#ef4b3f" stroke="#1b2a4a" stroke-width="2.5"/><circle cx="32" cy="63" r="16" fill="#fff" stroke="#1b2a4a" stroke-width="2.5"/><path d="M22 56 h20 M20 61 h24 M20 66 h24 M22 71 h20" stroke="#1b2a4a" stroke-width="1.5"/><rect x="56" y="47" width="27" height="11" fill="#e6f5ff" stroke="#1b2a4a" stroke-width="2"/><circle cx="63" cy="73" r="6" fill="#ffc928" stroke="#1b2a4a" stroke-width="2"/><circle cx="78" cy="73" r="6" fill="#ffc928" stroke="#1b2a4a" stroke-width="2"/>`),
+tv:pic(100,100,'Một đồ dùng có màn hình lớn đang hiện phong cảnh',`<rect x="7" y="18" width="86" height="56" rx="3" fill="#1b2a4a"/><rect x="12" y="23" width="76" height="46" fill="#bfe3ff"/><path d="M12 69 L34 44 L52 60 L66 50 L88 69Z" fill="#3aa35b"/><circle cx="72" cy="35" r="6" fill="#ffc928"/><path d="M36 74 l-6 11 h40 l-6 -11Z" fill="#7f8da8"/>`),
+lamp:pic(100,100,'Một đồ dùng có đế tròn, thân gập và phần đầu tỏa sáng',`<path d="M40 84 L26 52 L56 30" fill="none" stroke="#1b2a4a" stroke-width="5"/><circle cx="73" cy="50" r="8" fill="#ffc928" stroke="#1b2a4a" stroke-width="2"/><path d="M50 16 L78 38 L64 58 L38 32Z" fill="#1f6fd1" stroke="#1b2a4a" stroke-width="2.5"/><ellipse cx="42" cy="87" rx="25" ry="6" fill="#1b2a4a"/><path d="M82 60 l6 9 M73 64 l1 11 M87 51 l8 4" stroke="#ef4b3f" stroke-width="3"/>`),
+tuLanh:pic(100,100,'Một đồ dùng dạng tủ cao có hai cánh cửa và hai tay nắm',`<rect x="28" y="6" width="44" height="84" rx="4" fill="#a9b5cc" stroke="#1b2a4a" stroke-width="2.5"/><path d="M28 34 h44" stroke="#1b2a4a" stroke-width="2.5"/><path d="M36 16 v11 M36 42 v22" stroke="#1b2a4a" stroke-width="4"/><path d="M34 90 v5 M66 90 v5" stroke="#1b2a4a" stroke-width="5"/>`),
+poke:pic(240,150,'Bạn nhỏ cầm bút chọc vào quạt đang quay',`<rect y="136" width="240" height="14" fill="#c98146"/><path d="M80 90 V132" stroke="#1b2a4a" stroke-width="9"/><ellipse cx="80" cy="135" rx="32" ry="6" fill="#1b2a4a"/>${cage(80,58,46)}${girl(184,54)}<path d="M174 80 L138 70" stroke="#f0b98d" stroke-width="8" stroke-linecap="round"/><path d="M142 71 L92 58" stroke="#111" stroke-width="4"/>`),
+tvNear:pic(240,150,'Bạn nhỏ đứng sát màn hình ti vi',`<rect y="136" width="240" height="14" fill="#c98146"/><rect x="20" y="104" width="112" height="33" fill="#d8a878" stroke="#1b2a4a" stroke-width="2"/><path d="M60 96 h32 v8 h-32Z" fill="#5c6a86"/><rect x="24" y="16" width="104" height="80" rx="4" fill="#1b2a4a"/><rect x="31" y="23" width="90" height="66" fill="#bfe3ff"/><circle cx="50" cy="38" r="6" fill="#c98146"/><circle cx="74" cy="38" r="6" fill="#c98146"/><circle cx="62" cy="50" r="14" fill="#c98146"/><circle cx="57" cy="48" r="2"/><circle cx="67" cy="48" r="2"/><path d="M57 55 q5 4 10 0 M96 64 v-22 l14 -4 v22" fill="none" stroke="#1b2a4a" stroke-width="2.5"/><circle cx="92" cy="64" r="4"/><circle cx="106" cy="60" r="4"/>${girl(158,54)}`),
+water:pic(240,150,'Cốc nước đổ tràn cạnh ổ cắm điện đang cắm hai phích',`<rect y="104" width="240" height="46" fill="#d8a878"/><path d="M92 122 q-10 -14 24 -14 q50 -6 84 4 q34 10 6 22 q-50 12 -96 4 q-24 -4 -18 -16Z" fill="#7cc4f5" stroke="#1f6fd1" stroke-width="2"/><rect x="14" y="78" width="130" height="38" rx="7" fill="#fff" stroke="#1b2a4a" stroke-width="3"/><path d="M38 82 C38 30 58 50 34 0" stroke="#1b2a4a" stroke-width="5" fill="none"/><path d="M78 82 C78 34 54 44 52 0" stroke="#ef4b3f" stroke-width="5" fill="none"/><rect x="26" y="80" width="24" height="26" rx="4" fill="#1b2a4a"/><rect x="66" y="80" width="24" height="26" rx="4" fill="#1b2a4a"/><rect x="106" y="84" width="26" height="24" rx="4" fill="#fff" stroke="#1b2a4a" stroke-width="2"/><circle cx="114" cy="96" r="2.5"/><circle cx="124" cy="96" r="2.5"/><path d="M160 96 q-10 6 -10 16" fill="none" stroke="#1f6fd1" stroke-width="4"/><g transform="translate(196 98) rotate(-80)"><path d="M-15 -34 L15 -34 L11 14 L-11 14Z" fill="#e6f5ff" stroke="#1b2a4a" stroke-width="3"/></g>`)
+});
+const qimg=x=>x.img?`<div class="qimg${/240 150/.test(PIC[x.img]||'')?' wide':''}">${SIGN[x.img]||PIC[x.img]}</div>`:'';
+const PAGE=['Khoanh đáp án, đèn học','Nhìn hình, quạt điện, các bước','Điền từ, nêu 2 việc làm','Xem hình, xử lí nguy hiểm','Tình huống về điện'];
+const BANK=Q.filter(x=>!x.pg).length;
 
 /* ---------- Dạng bài: a = đáp án của từng dòng, theo vị trí trong c ---------- */
 const TIP={
@@ -347,13 +406,14 @@ const rightOf=x=>isTF(x)?(x.tf?0:1):0;
 const prep=id=>({id,ord:isTF(Q[id])?[0,1]:shuffle(Q[id].o.map((_,i)=>i))});
 const fmt=n=>String(n).replace('.',',');
 const starsFor=t=>t>=9?3:t>=7?2:t>=5?1:0;
-const titleOf=()=>S.mode==='hk1'?'Thi thử cuối học kì 1':S.mode==='exam'?'Thi thử cả năm':S.mode==='wrong'?'Ôn lại câu sai':`Bài ${S.l+1}. ${L[S.l].t}`;
+const titleOf=()=>S.mode==='de'?(S.l?'Đề ôn mới · Phần '+S.l:'Đề ôn mới · Cả đề'):S.mode==='hk1'?'Thi thử cuối học kì 1':S.mode==='exam'?'Thi thử cả năm':S.mode==='wrong'?'Ôn lại câu sai':`Bài ${S.l+1}. ${L[S.l].t}`;
 
 function go(v){S.v=v;render();scrollTo(0,0)}
 function begin(mode,l){
   let ids;
-  if(mode==='lesson')ids=shuffle(Q.map((x,i)=>x.b===l?i:-1).filter(i=>i>=0));
-  else if(mode==='exam'||mode==='hk1'){const nb=mode==='hk1'?6:9,by=L.slice(0,nb).map((_,b)=>shuffle(Q.map((x,i)=>x.b===b?i:-1).filter(i=>i>=0)));ids=[];let k=0;while(ids.length<20){const b=k%nb,pool=by[b];if(pool.length)ids.push(pool.shift());k++}ids=shuffle(ids)}
+  if(mode==='lesson')ids=shuffle(Q.map((x,i)=>x.b===l&&!x.pg?i:-1).filter(i=>i>=0));
+  else if(mode==='de')ids=Q.map((x,i)=>x.pg&&(!l||x.pg===l)?i:-1).filter(i=>i>=0);
+  else if(mode==='exam'||mode==='hk1'){const nb=mode==='hk1'?6:9,by=L.slice(0,nb).map((_,b)=>shuffle(Q.map((x,i)=>x.b===b&&!x.pg?i:-1).filter(i=>i>=0)));ids=[];let k=0;while(ids.length<20){const b=k%nb,pool=by[b];if(pool.length)ids.push(pool.shift());k++}ids=shuffle(ids)}
   else ids=shuffle(store.get('cn3-wrong',[]).filter(i=>Q[i]));
   if(!ids.length)return;
   S={v:'quiz',mode,l,qs:ids.map(prep),i:0,picks:[],hint:{}};go('quiz');
@@ -376,7 +436,7 @@ function next(){
   else{
     const right=S.qs.filter((c,i)=>S.picks[i]===rightOf(Q[c.id])).length,ten=Math.round(right/S.qs.length*20)/2;
     S.right=right;S.ten=ten;
-    const key=S.mode==='lesson'?'L'+S.l:S.mode;const best=store.get('cn3-best',{});
+    const key=S.mode==='lesson'?'L'+S.l:S.mode==='de'?'P'+S.l:S.mode;const best=store.get('cn3-best',{});
     if(S.mode!=='wrong'&&(best[key]===undefined||ten>best[key])){best[key]=ten;store.set('cn3-best',best)}
     go('result');
   }
@@ -386,7 +446,7 @@ function next(){
 let ac;
 function beep(ok){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();const t=ac.currentTime;(ok?[660,880]:[300,220]).forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain();o.type=ok?'triangle':'sine';o.frequency.value=f;g.gain.setValueAtTime(.0001,t+i*.12);g.gain.exponentialRampToValueAtTime(.18,t+i*.12+.02);g.gain.exponentialRampToValueAtTime(.0001,t+i*.12+.2);o.connect(g).connect(ac.destination);o.start(t+i*.12);o.stop(t+i*.12+.22)})}catch{}}
 const canSpeak='speechSynthesis' in window;
-function speak(){try{let txt;if(S.v==='essay')txt=E[S.i].q;else{const c=S.qs[S.i],x=Q[c.id],o=optsOf(x);txt=x.q+'. '+c.ord.map((j,k)=>'ABCD'[k]+'. '+o[j]).join('. ')}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(txt);u.lang='vi-VN';const v=speechSynthesis.getVoices().find(v=>/^vi/i.test(v.lang));if(v)u.voice=v;u.rate=.9;speechSynthesis.speak(u)}catch{}}
+function speak(){try{let txt;if(S.v==='essay')txt=E[S.i].q;else{const c=S.qs[S.i],x=Q[c.id],o=optsOf(x);txt=x.q.replace(/<[^>]*>/g,' ').replace(/…+/g,' chỗ chấm ')+'. '+c.ord.map((j,k)=>'ABCD'[k]+'. '+o[j]).join('. ')}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(txt);u.lang='vi-VN';const v=speechSynthesis.getVoices().find(v=>/^vi/i.test(v.lang));if(v)u.voice=v;u.rate=.9;speechSynthesis.speak(u)}catch{}}
 
 /* ---------- Giao diện ---------- */
 function vHome(){
@@ -396,15 +456,18 @@ function vHome(){
 <p>Ôn theo sách Kết nối tri thức: đọc ghi nhớ, luyện từng dạng bài, tập viết tự luận rồi thi thử 20 câu.${eb!==undefined?` Điểm thi thử học kì 1 cao nhất: <b>${fmt(eb)}</b>.`:''}</p>
 <div class="row"><button class="btn go" data-act="hk1">Thi thử cuối học kì 1</button><button class="btn alt" data-act="exam">Thi thử cả năm</button>${wrong?`<button class="btn alt" data-act="wrong">Ôn lại ${wrong} câu sai</button>`:''}</div>
 </div>${HERO}</div></section>
+<section class="band"><div class="wrap"><h2>Đề ôn mới</h2><p class="sub">19 bài giống phiếu của cô, đổi thành ${Q.length-BANK} câu bấm chọn. Mỗi lần làm một phần cho đỡ mệt.</p>
+<div class="grid">${PAGE.map((t,i)=>{const b=best['P'+(i+1)];return `<button class="les" data-act="de" data-l="${i+1}">${ICON[[1,2,3,4,5][i]]}<div><small>Phần ${i+1} · ${Q.filter(q=>q.pg===i+1).length} câu</small><strong>${t}</strong>${b!==undefined?`<small>${stars(starsFor(b))} ${fmt(b)} điểm</small>`:''}</div></button>`}).join('')}
+<button class="les" data-act="de" data-l="0">${ICON[0]}<div><small>${Q.length-BANK} câu</small><strong>Làm cả đề</strong>${best.P0!==undefined?`<small>${stars(starsFor(best.P0))} ${fmt(best.P0)} điểm</small>`:''}</div></button></div></div></section>
 <section class="band hk"><div class="wrap"><h2>Ôn cuối học kì 1</h2><p class="sub">Đi lần lượt từ trái sang phải: học cách làm, luyện dạng bài, rồi tập viết.</p>
 <div class="grid"><button class="les" data-act="guide">${ICON[6]}<div><strong>Cách làm bài thi</strong><small>Mẹo trắc nghiệm và tự luận</small></div></button>
 <button class="les" data-act="drill" data-l="0">${ICON[2]}<div><strong>Các dạng bài trong đề</strong><small>Nối, điền từ, đánh số, đúng sai</small><small>Đã đúng hết ${nd}/${D.length} câu</small></div></button>
 <button class="les" data-act="essay" data-l="0">${ICON[5]}<div><strong>Tập viết tự luận</strong><small>Có khung câu và bài mẫu</small><small>Đã làm ${ne}/${E.length} câu</small></div></button></div></div></section>
-<section class="band"><div class="wrap"><h2>Ôn theo bài</h2><p class="sub">${Q.length} câu hỏi trong 9 bài. Bài 1 đến bài 6 thuộc học kì 1. Làm đúng nhiều để được 3 sao.</p>
-<div class="grid">${L.map((x,i)=>{const b=best['L'+i];return `<button class="les" data-act="learn" data-l="${i}">${ICON[i]}<div><small>Bài ${i+1} · ${Q.filter(q=>q.b===i).length} câu</small><strong>${x.t}</strong>${b!==undefined?`<small>${stars(starsFor(b))} ${fmt(b)} điểm</small>`:''}</div></button>`}).join('')}</div></div></section>`;
+<section class="band"><div class="wrap"><h2>Ôn theo bài</h2><p class="sub">${BANK} câu hỏi trong 9 bài. Bài 1 đến bài 6 thuộc học kì 1. Làm đúng nhiều để được 3 sao.</p>
+<div class="grid">${L.map((x,i)=>{const b=best['L'+i];return `<button class="les" data-act="learn" data-l="${i}">${ICON[i]}<div><small>Bài ${i+1} · ${Q.filter(q=>q.b===i&&!q.pg).length} câu</small><strong>${x.t}</strong>${b!==undefined?`<small>${stars(starsFor(b))} ${fmt(b)} điểm</small>`:''}</div></button>`}).join('')}</div></div></section>`;
 }
 function vLearn(){
-  const x=L[S.l],n=Q.filter(q=>q.b===S.l).length;
+  const x=L[S.l],n=Q.filter(q=>q.b===S.l&&!q.pg).length;
   return `<section class="band"><div class="wrap" style="max-width:820px">
 <div class="qhead"><div style="width:72px;flex:none">${ICON[S.l].replace('<svg','<svg style="width:72px;height:72px;background:var(--soft);border-radius:18px;padding:8px"')}</div><div><small class="qtag">Bài ${S.l+1}</small><h2>${x.t}</h2></div></div>
 <div class="note"><h3>Ghi nhớ</h3><ul>${x.n.map(t=>`<li>${t}</li>`).join('')}</ul></div>
@@ -418,8 +481,8 @@ function vQuiz(){
   const fb=done?(p===r?`<div class="fb ok" role="status"><b>Đúng rồi! Giỏi quá!</b>${x.g}</div>`:`<div class="fb bad" role="status"><b>Chưa đúng rồi</b>Đáp án đúng: <u>${o[r]}</u>. ${x.g}</div>`):'';
   return `<section class="band"><div class="wrap" style="max-width:880px">
 <div class="qhead"><strong>${titleOf()}</strong><div class="prog" aria-hidden="true"><i style="width:${(S.i+(done?1:0))/n*100}%"></i></div><strong>Câu ${S.i+1}/${n}</strong><span class="qtag">Đúng ${right}</span></div>
-<div class="qcard"><span class="qtag">${isTF(x)?'Đúng hay sai?':'Chọn đáp án đúng'}${S.mode!=='lesson'?' · Bài '+(x.b+1):''}</span>
-<div class="qtext">${x.q}</div>${x.img?`<div class="qimg">${SIGN[x.img]}</div>`:''}
+<div class="qcard"><span class="qtag">${isTF(x)?'Đúng hay sai?':'Chọn đáp án đúng'}${S.mode!=='lesson'?(S.mode==='de'?' · Bài '+x.de+' trong đề':' · Bài '+(x.b+1)):''}</span>
+<div class="qtext">${x.q}</div>${qimg(x)}
 <div class="opts">${optHtml}</div>${hi&&!done?`<div class="note" role="status">${isTF(x)?'Tìm từ quan trọng trong câu, rồi nhớ lại: '+L[x.b].n.join(' '):'Đã loại bớt đáp án sai. Con đọc lại câu hỏi, so sánh hai đáp án còn lại rồi chọn nhé.'}</div>`:''}${fb}
 <div class="tools">${canSpeak?`<button class="ghost" data-act="speak">Đọc câu hỏi</button>`:'<span></span>'}${!done&&!hi?'<button class="ghost" data-act="hint">Gợi ý</button>':''}${done?`<button id="nextBtn" class="btn blue" data-act="next">${S.i<n-1?'Câu tiếp theo':'Xem điểm'}</button>`:''}</div>
 </div></div></section>`;
@@ -432,7 +495,7 @@ function vResult(){
 <p>Đúng ${S.right}/${S.qs.length} câu. ${msg}</p>
 <div class="row"><button class="btn go" data-act="again">Làm lại</button>${wrongs.length?`<button class="btn alt" data-act="wrong">Ôn lại câu sai</button>`:''}<button class="btn alt" data-act="home">Trang chính</button></div>
 </div></section>
-${wrongs.length?`<section class="band"><div class="wrap" style="max-width:880px"><h2>Xem lại câu chưa đúng</h2><ul class="wl">${wrongs.map(w=>{const o=optsOf(w.x);return `<li><b>${w.x.q}</b>${w.x.img?`<div class="qimg">${SIGN[w.x.img]}</div>`:''}<div class="y">Con chọn: ${o[w.p]}</div><div class="r">Đáp án đúng: ${o[rightOf(w.x)]}</div><div>${w.x.g}</div></li>`}).join('')}</ul></div></section>`:''}`;
+${wrongs.length?`<section class="band"><div class="wrap" style="max-width:880px"><h2>Xem lại câu chưa đúng</h2><ul class="wl">${wrongs.map(w=>{const o=optsOf(w.x);return `<li><b>${w.x.q}</b>${qimg(w.x)}<div class="y">Con chọn: ${o[w.p]}</div><div class="r">Đáp án đúng: ${o[rightOf(w.x)]}</div><div>${w.x.g}</div></li>`}).join('')}</ul></div></section>`:''}`;
 }
 /* ---------- Ôn cuối học kì 1 ---------- */
 const KIND={tick:'Đánh dấu ô đúng',match:'Nối',tf:'Đúng ghi Đ, sai ghi S',order:'Đánh số thứ tự',fill:'Điền từ'};
@@ -505,6 +568,7 @@ document.addEventListener('click',e=>{
   else if(a==='start')begin('lesson',l);
   else if(a==='exam')begin('exam');
   else if(a==='hk1')begin('hk1');
+  else if(a==='de')begin('de',l);
   else if(a==='hint')hint();
   else if(a==='guide'){S={v:'guide'};go('guide')}
   else if(a==='drill')openDrill(l);
