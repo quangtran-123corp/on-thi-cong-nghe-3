@@ -1,1 +1,4 @@
 *.pdf
+# anh chup bai cua be: co ten, khong dua len repo cong khai
+*.jpg
+*.jpeg
